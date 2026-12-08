@@ -6,7 +6,7 @@
 
 ### Gorgeous live radio for WordPress. Free. Forever. No catch.
 
-**[Multi-Station Demo](https://littlewebshack.com/plugins/radio-player/)**
+**[Fully Working Multi-Station Demo](https://littlewebshack.com/plugins/radio-player/)**
 
 Most WordPress audio players look like they were designed in 2009. This one doesn't.
 
