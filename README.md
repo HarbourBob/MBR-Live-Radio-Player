@@ -6,6 +6,8 @@
 
 ### Gorgeous live radio for WordPress. Free. Forever. No catch.
 
+**[Multi-Station Demo](https://littlewebshack.com/plugins/radio-player/)**
+
 Most WordPress audio players look like they were designed in 2009. This one doesn't.
 
 **MBR Live Radio Player** is a beautiful, fully-featured audio player that handles live radio streams *and* Media Library playlists — with six skins, glassmorphism, custom gradients, live now-playing metadata, **album artwork for the song that's playing right now**, and a sticky player that follows your listeners around the site.
