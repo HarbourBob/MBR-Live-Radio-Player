@@ -6,7 +6,11 @@
 
 ### Gorgeous live radio for WordPress. Free. Forever. No catch.
 
-**[Fully Working Multi-Station Demo](https://littlewebshack.com/plugins/radio-player/)**
+![Version](https://img.shields.io/badge/version-3.12.7-blue.svg)
+![WordPress](https://img.shields.io/badge/WordPress-5.2%2B-blue.svg)
+![Tested](https://img.shields.io/badge/tested%20up%20to-7.0-blue.svg)
+![PHP](https://img.shields.io/badge/PHP-7.2%2B-purple.svg)
+![License](https://img.shields.io/badge/license-GPL--2.0%2B-green.svg)
 
 Most WordPress audio players look like they were designed in 2009. This one doesn't.
 
@@ -14,7 +18,7 @@ Most WordPress audio players look like they were designed in 2009. This one does
 
 No subscriptions. No "pro" tier waiting in the wings. No data harvesting. Built by one developer in Cleethorpes, UK, who just wanted radio streaming that works.
 
-**[⬇️ Download v3.12.7](https://littlewebshack.com/?mbr_dl=06bf079048c3beb9)** · **[📖 User Guide (PDF)](https://github.com/HarbourBob/MBR-Live-Radio-Player/blob/main/MBR-Live-Radio-Player-User-Guide.pdf)** · **[🌐 littlewebshack.com](https://littlewebshack.com)** · **[👨‍💻 madebyrobert.co.uk](https://madebyrobert.co.uk)**
+**[⬇️ Download v3.12.7](https://littlewebshack.com/downloads/radio-player/mbr-live-radio-player-3.12.7.zip)** · **[📖 User Guide (PDF)](https://github.com/HarbourBob/MBR-Live-Radio-Player/blob/main/MBR-Live-Radio-Player-User-Guide.pdf)** · **[🌐 littlewebshack.com](https://littlewebshack.com)** · **[👨‍💻 madebyrobert.co.uk](https://madebyrobert.co.uk)**
 
 ---
 
