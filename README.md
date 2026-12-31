@@ -6,7 +6,7 @@
 
 ### Gorgeous live radio for WordPress. Free. Forever. No catch.
 
-![Version](https://img.shields.io/badge/version-3.12.7-blue.svg)
+![Version](https://img.shields.io/badge/version-3.12.9-blue.svg)
 ![WordPress](https://img.shields.io/badge/WordPress-5.2%2B-blue.svg)
 ![Tested](https://img.shields.io/badge/tested%20up%20to-7.0-blue.svg)
 ![PHP](https://img.shields.io/badge/PHP-7.2%2B-purple.svg)
@@ -17,8 +17,6 @@ Most WordPress audio players look like they were designed in 2009. This one does
 **MBR Live Radio Player** is a beautiful, fully-featured audio player that handles live radio streams *and* Media Library playlists — with six skins, glassmorphism, custom gradients, live now-playing metadata, **album artwork for the song that's playing right now**, and a sticky player that follows your listeners around the site.
 
 No subscriptions. No "pro" tier waiting in the wings. No data harvesting. Built by one developer in Cleethorpes, UK, who just wanted radio streaming that works.
-
-**[⬇️ Download v3.12.7](https://littlewebshack.com/downloads/radio-player/mbr-live-radio-player-3.12.7.zip)** · **[📖 User Guide (PDF)](https://github.com/HarbourBob/MBR-Live-Radio-Player/blob/main/MBR-Live-Radio-Player-User-Guide.pdf)** · **[🌐 littlewebshack.com](https://littlewebshack.com)** · **[👨‍💻 madebyrobert.co.uk](https://madebyrobert.co.uk)**
 
 ---
 
