@@ -143,6 +143,7 @@ class MBR_LRP_Shortcode {
         }
         
         // Build player HTML
+        MBR_LRP_Assets::enqueue_player_assets();
         ob_start();
         ?>
         <div class="mbr-radio-player<?php echo esc_attr( $skin_class . $dark_mode_class . $glassmorphism_class ); ?>"<?php echo $custom_gradient; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- Already escaped via sprintf and esc_attr ?> 
@@ -301,6 +302,7 @@ class MBR_LRP_Shortcode {
         // Encode tracks as JSON for JS
         $tracks_json = wp_json_encode( array_values( $tracks ) );
         
+        MBR_LRP_Assets::enqueue_player_assets();
         ob_start();
         ?>
         <div id="<?php echo esc_attr( $player_id ); ?>"
@@ -563,6 +565,7 @@ class MBR_LRP_Shortcode {
         }
         
         // Build sticky player HTML
+        MBR_LRP_Assets::enqueue_player_assets();
         ob_start();
         
         if ( defined( 'WP_DEBUG' ) && WP_DEBUG ) {
