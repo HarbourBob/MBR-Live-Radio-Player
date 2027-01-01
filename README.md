@@ -18,11 +18,23 @@ Most WordPress audio players look like they were designed in 2009. This one does
 
 No subscriptions. No "pro" tier waiting in the wings. No data harvesting. Built by one developer in Cleethorpes, UK, who just wanted radio streaming that works.
 
+**[⬇️ Download v3.12.9](https://littlewebshack.com/?mbr_dl=d5862870ee28fa4b)** · **[📖 User Guide (PDF)](https://github.com/HarbourBob/MBR-Live-Radio-Player/blob/main/MBR-Live-Radio-Player-User-Guide-3.12.9.pdf)** · **[🌐 littlewebshack.com](https://littlewebshack.com)** · **[👨‍💻 madebyrobert.co.uk](https://madebyrobert.co.uk)**
+
 ---
+
+## 3.12.9 — Header widgets and templates
+
+Version 3.12.9 loads the player styles and scripts when a shortcode runs in a header widget or theme template, even on pages without a player in the main content. This fixes missing skins, overlapping icons and unresponsive controls.
+
+The updated user guide covers header placement on page 27 and HTTPS streams with Centova Cast on page 28.
+
+### Also included from 3.12.8
+
+Version 3.12.8 keeps controls responsive while playlists load, lets listeners retry failed requests and prevents a previous station from taking over after a switch.
 
 ## 📻 3.12.7 — the stations that wouldn't play, now play
 
-If a station has ever refused to start on you, this is the release to update to.
+This release improved playlist and AAC playback.
 
 ### `.pls` playlists now work
 
@@ -187,7 +199,7 @@ Works in every modern desktop and mobile browser. HTTPS recommended (and require
 
 ## 📖 Documentation
 
-The **[full User Guide (PDF)](https://github.com/HarbourBob/MBR-Live-Radio-Player/blob/main/MBR-Live-Radio-Player-User-Guide.pdf)** covers everything in 26 illustrated pages — installation, both player modes, all six skins, the shortcode reference, multi-station groups, track artwork and the lightbox, proxy settings, FAQs, troubleshooting and a full privacy breakdown.
+The **[full User Guide (PDF)](https://github.com/HarbourBob/MBR-Live-Radio-Player/blob/main/MBR-Live-Radio-Player-User-Guide-3.12.9.pdf)** covers everything in 28 illustrated pages — installation, both player modes, all six skins, the shortcode reference, multi-station groups, track artwork and the lightbox, proxy settings, FAQs, troubleshooting and a full privacy breakdown.
 
 ---
 
@@ -215,7 +227,15 @@ Yes, in 3.11.2. A rate-limiting bug cut listeners off from metadata after roughl
 The plugin checks a GitHub-hosted manifest via Plugin Update Checker. When a new version ships, it appears on your Plugins screen like any other update — one click to install.
 
 **My stream won't play — help?**
-Update to 3.12.7 first — it fixed several whole categories of this. If it persists, enable the built-in proxy in the station settings and try setting Proxy Mode to "Proxy all streams". Check the stream URL loads directly in a browser tab too. The console now names the actual problem rather than blaming the audio format.
+Open the stream URL in a browser and check that it plays the intended station. If an HTTP stream fails on an HTTPS site, check that the stream proxy is enabled under **Radio Stations > Proxy Settings**.
+
+**Why does my header player show plain buttons?**
+
+Update to 3.12.9 or later and keep your existing shortcode. For a new player, add a Shortcode block to your header and paste `[mbr_radio_player id="123" skin="retro"]`. Replace 123 with your station ID. Clear any page and CSS or JavaScript caches, then test a page where the header is the only player.
+
+**How do I use Centova Cast with HTTPS?**
+
+Ask your host for the direct HTTPS audio URL for your Centova Cast mount point. Copy the full address into Stream URL, including any ?mp= parameter. Changing http to https on the same port may fail. Under Radio Stations > Proxy Settings, select Proxy HTTP streams only so HTTPS audio goes directly to listeners. Save, clear the page cache and test playback.
 
 **Can I use a `.pls` link from a station directory?**
 Yes, since 3.12.7. Paste it straight into the Stream URL field — the player reads the real stream address out of it, and refreshes the link automatically if it turns out to have expired.
@@ -225,7 +245,7 @@ Yes, since 3.12.7. Paste it straight into the Stream URL field — the player re
 ## 💬 Support & credits
 
 - 📧 **Email:** support@madebyrobert.co.uk
-- 📖 **User Guide:** [MBR-Live-Radio-Player-User-Guide.pdf](https://github.com/HarbourBob/MBR-Live-Radio-Player/blob/main/MBR-Live-Radio-Player-User-Guide.pdf)
+- 📖 **User Guide:** [MBR-Live-Radio-Player-User-Guide-3.12.9.pdf](https://github.com/HarbourBob/MBR-Live-Radio-Player/blob/main/MBR-Live-Radio-Player-User-Guide-3.12.9.pdf)
 - 🌐 **More free plugins & dev tools:** [Little Web Shack](https://littlewebshack.com)
 - 👨‍💻 **Hire the developer:** [Made by Robert](https://madebyrobert.co.uk)
 
@@ -241,4 +261,4 @@ GPL-2.0-or-later. Use it, fork it, ship it on client sites — it's yours.
 
 ---
 
-<p align="center"><strong><a href="https://littlewebshack.com/downloads/radio-player/mbr-live-radio-player-3.12.7.zip">⬇️ Download MBR Live Radio Player v3.12.7</a></strong><br>Free. Forever. No catch.</p>
+<p align="center"><strong><a href="https://littlewebshack.com/?mbr_dl=d5862870ee28fa4b">⬇️ Download MBR Live Radio Player v3.12.9</a></strong><br>Free. Forever. No catch.</p>
